@@ -1,15 +1,1 @@
-# Operating system files
-Thumbs.db
-Desktop.ini
-.DS_Store
-
-# Local editor settings and temporary files
-.idea/
-*.swp
-*.tmp
-
-# Local environment and credentials
 .env
-.env.*
-!.env.example
-!.env.sample
